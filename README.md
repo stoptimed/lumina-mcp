@@ -2,6 +2,8 @@
 
 Remote MCP server for [Lumina](https://lumina-app.me), a tasks, habits, notes and focus app. "Lumina Tasks" is the name Lumina uses in directories: same app, same account, same server. It lets an AI assistant (Claude, ChatGPT, or any MCP client) save what you talk about straight into your Lumina.
 
+[![Lumina Tasks MCP connector](https://glama.ai/mcp/connectors/io.github.stoptimed/lumina-tasks/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.stoptimed/lumina-tasks)
+
 **Server URL:** `https://lumina-app.me/mcp`
 
 - Transport: Streamable HTTP
