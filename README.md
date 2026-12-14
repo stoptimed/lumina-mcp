@@ -26,11 +26,19 @@ Remote MCP server for [Lumina](https://lumina-app.me), a tasks, habits, notes an
 | `delete_task` | Delete a task and its steps | `tasks.edit` |
 | `delete_subtask` | Delete a step | `tasks.edit` |
 | `add_habit` | Add a habit on chosen weekdays | `habits.write` |
-| `add_note` | Add a note | `notes.write` |
+| `add_note` | Add a note, with an optional space and tags | `notes.write` |
+| `list_notes` | List notes, by space, tag or last change | `notes.read` |
+| `get_note` | Read one note in full, with the notes it is linked to | `notes.read` |
+| `update_note` | Rename, retag or move a note, replace its text or add to its end | `notes.edit` |
+| `link_notes` | Link or unlink two notes in the notes graph | `notes.edit` |
+| `remember` | Save a memory about the user for later conversations (Student and Pro) | `notes.write` |
+| `recall` | Read the saved memories, by words or tag | `notes.read` |
+| `forget` | Remove a memory for good | `notes.edit` |
 | `add_event` | Add an event to the linked Google Calendar | `calendar.write` |
-| `add_to_group` | Add a task to a shared group (editor role) | `groups.write` |
 
-Priority goes from 0 (none) to 3 (high); the app shows it as 1 to 3 colored icons. Changes and deletions (`tasks.edit`) apply right away; an assistant connected before this permission existed must be reconnected to get it.
+Priority goes from 0 (none) to 3 (high); the app shows it as 1 to 3 colored icons. Changes and deletions (`tasks.edit`, `notes.edit`) apply right away; an assistant connected before a permission existed must be reconnected to get it.
+
+Memories are kept apart from your notes, on the Student and Pro plans. Assistants have no access to groups.
 
 Everything an assistant adds shows the assistant's name and waits in the app's AI inbox until you keep it, unless you turn on "Validate automatically".
 
